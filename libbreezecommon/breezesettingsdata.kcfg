@@ -157,7 +157,7 @@
         <default>false</default>
     </entry>
 
-    <entry name="IntegratedMenuStyle" type="Enum">
+    <entry name="IntegratedMenuShowStyle" type="Enum">
         <choices>
             <choice name="AlwaysExpandOnHover" />
             <choice name="AlwaysTakeRoom" />
