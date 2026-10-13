@@ -181,6 +181,10 @@ git checkout plasma6.6
 ./install.sh
 ```
 
+```
+kwin_wayland --replace &
+```
+
 Uninstall build script:
 
 ```
