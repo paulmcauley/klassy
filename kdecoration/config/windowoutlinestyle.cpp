@@ -27,6 +27,8 @@ WindowOutlineStyle::WindowOutlineStyle(KSharedConfig::Ptr config, KSharedConfig:
     // track ui changes
     // direct connections are used in several places so the slot can detect the immediate m_loading status (not available in a queued connection)
     connect(m_ui->windowOutlineThickness, SIGNAL(valueChanged(double)), SLOT(updateChanged()), Qt::ConnectionType::DirectConnection);
+    connect(m_ui->colorizeWindowOutlineWithButton, &QAbstractButton::toggled, this, &WindowOutlineStyle::updateChanged, Qt::ConnectionType::DirectConnection);
+    connect(m_ui->windowOutlineThicknessColorized, SIGNAL(valueChanged(double)), SLOT(updateChanged()), Qt::ConnectionType::DirectConnection);
     connect(m_ui->windowOutlineStyleActive, SIGNAL(currentIndexChanged(int)), SLOT(updateChanged()), Qt::ConnectionType::DirectConnection);
     connect(m_ui->windowOutlineStyleActive, SIGNAL(currentIndexChanged(int)), SLOT(windowOutlineStyleActiveChanged()), Qt::ConnectionType::DirectConnection);
     connect(m_ui->windowOutlineStyleInactive, SIGNAL(currentIndexChanged(int)), SLOT(updateChanged()), Qt::ConnectionType::DirectConnection);
@@ -110,6 +112,8 @@ void WindowOutlineStyle::loadMain(const bool assignUiValuesOnly)
     }
 
     m_ui->windowOutlineThickness->setValue(m_internalSettings->windowOutlineThickness());
+    m_ui->colorizeWindowOutlineWithButton->setChecked(m_internalSettings->colorizeWindowOutlineWithButton());
+    m_ui->windowOutlineThicknessColorized->setValue(m_internalSettings->windowOutlineThicknessColorized());
     m_ui->windowOutlineStyleActive->setCurrentIndex(m_internalSettings->windowOutlineStyle(true));
     m_ui->windowOutlineStyleInactive->setCurrentIndex(m_internalSettings->windowOutlineStyle(false));
     m_ui->lockWindowOutlineStyleActive->setChecked(m_internalSettings->lockWindowOutlineStyleActiveInactive());
@@ -166,6 +170,8 @@ void WindowOutlineStyle::save(const bool reloadKwinConfig)
 
     // apply modifications from ui
     m_internalSettings->setWindowOutlineThickness(m_ui->windowOutlineThickness->value());
+    m_internalSettings->setColorizeWindowOutlineWithButton(m_ui->colorizeWindowOutlineWithButton->isChecked());
+    m_internalSettings->setWindowOutlineThicknessColorized(m_ui->windowOutlineThicknessColorized->value());
     m_internalSettings->setWindowOutlineStyle(true, m_ui->windowOutlineStyleActive->currentIndex());
     m_internalSettings->setWindowOutlineStyle(false, m_ui->windowOutlineStyleInactive->currentIndex());
     m_internalSettings->setLockWindowOutlineStyleActiveInactive(m_ui->lockWindowOutlineStyleActive->isChecked());
@@ -263,6 +269,10 @@ void WindowOutlineStyle::updateChanged()
     bool modified(false);
 
     if (m_ui->windowOutlineThickness->value() != m_internalSettings->windowOutlineThickness())
+        modified = true;
+    else if (m_ui->colorizeWindowOutlineWithButton->isChecked() != m_internalSettings->colorizeWindowOutlineWithButton())
+        modified = true;
+    else if (m_ui->windowOutlineThicknessColorized->value() != m_internalSettings->windowOutlineThicknessColorized())
         modified = true;
     else if (m_ui->windowOutlineStyleActive->currentIndex() != m_internalSettings->windowOutlineStyle(true))
         modified = true;
