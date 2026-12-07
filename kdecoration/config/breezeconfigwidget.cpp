@@ -190,7 +190,6 @@ ConfigWidget::ConfigWidget(QObject *parent, const KPluginMetaData &data, const Q
     connect(m_ui.roundAllCornersWhenNoBorders, &QAbstractButton::toggled, this, &ConfigWidget::updateChanged, Qt::ConnectionType::DirectConnection);
     connect(m_ui.useTitleBarColorForAllBorders, &QAbstractButton::toggled, this, &ConfigWidget::updateChanged, Qt::ConnectionType::DirectConnection);
     connect(m_ui.drawBorderOnMaximizedWindows, &QAbstractButton::toggled, this, &ConfigWidget::updateChanged, Qt::ConnectionType::DirectConnection);
-    connect(m_ui.colorizeWindowOutlineWithButton, &QAbstractButton::toggled, this, &ConfigWidget::updateChanged, Qt::ConnectionType::DirectConnection);
 
     // only enable animationsSpeed when animationsEnabled is checked
     connect(m_ui.animationsEnabled, &QAbstractButton::toggled, this, &ConfigWidget::setEnabledAnimationsSpeed);
@@ -514,8 +513,6 @@ void ConfigWidget::updateChanged()
 
     // buttons
     if (m_ui.buttonIconStyle->currentIndex() != m_internalSettings->buttonIconStyle())
-    else if (qAbs(m_ui.titleBarSeparatorThickness->value() - m_internalSettings->titleBarSeparatorThickness()) > 0.001)
-        modified = true;
         modified = true;
     else if (m_ui.buttonShape->currentIndex() != m_internalSettings->buttonShape())
         modified = true;
@@ -545,6 +542,8 @@ void ConfigWidget::updateChanged()
     else if (m_ui.drawBackgroundGradient->isChecked() != m_internalSettings->drawBackgroundGradient())
         modified = true;
     else if (m_ui.drawTitleBarSeparator->isChecked() != m_internalSettings->drawTitleBarSeparator())
+        modified = true;
+    else if (qAbs(m_ui.titleBarSeparatorThickness->value() - m_internalSettings->titleBarSeparatorThickness()) > 0.001)
         modified = true;
     else if (m_ui.boldTitle->isChecked() != m_internalSettings->boldTitle())
         modified = true;
