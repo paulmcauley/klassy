@@ -1026,11 +1026,74 @@
           </widget>
          </item>
          <item>
-          <widget class="QCheckBox" name="drawTitleBarSeparator">
-           <property name="text">
-            <string>Draw separator under titlebar</string>
-           </property>
-          </widget>
+          <layout class="QHBoxLayout" name="horizontalLayout_3">
+           <item>
+            <widget class="QCheckBox" name="drawTitleBarSeparator">
+             <property name="text">
+              <string>Draw separator under titlebar</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <spacer name="horizontalSpacer_7">
+             <property name="orientation">
+              <enum>Qt::Orientation::Horizontal</enum>
+             </property>
+             <property name="sizeType">
+              <enum>QSizePolicy::Policy::Fixed</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <layout class="QFormLayout" name="formLayout_2">
+             <item row="0" column="0">
+              <widget class="QLabel" name="label_2">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="text">
+                <string>Separator thickness:</string>
+               </property>
+               <property name="buddy">
+                <cstring>titleBarSeparatorThickness</cstring>
+               </property>
+              </widget>
+             </item>
+             <item row="0" column="1">
+              <widget class="QDoubleSpinBox" name="titleBarSeparatorThickness">
+               <property name="enabled">
+                <bool>false</bool>
+               </property>
+               <property name="minimum">
+                <double>0.500000000000000</double>
+               </property>
+               <property name="maximum">
+                <double>10.000000000000000</double>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="horizontalSpacer_6">
+             <property name="orientation">
+              <enum>Qt::Orientation::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>40</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
          </item>
          <item>
           <widget class="QCheckBox" name="boldTitle">
@@ -1383,13 +1446,6 @@
               </property>
              </widget>
             </item>
-            <item>
-             <widget class="QCheckBox" name="colorizeWindowOutlineWithButton">
-              <property name="text">
-               <string>Colourize with highlighted button's colour</string>
-              </property>
-             </widget>
-            </item>
            </layout>
           </widget>
          </item>
@@ -1682,7 +1738,6 @@
   </customwidget>
  </customwidgets>
  <tabstops>
-  <tabstop>tabWidget</tabstop>
   <tabstop>buttonIconStyle</tabstop>
   <tabstop>iconSize</tabstop>
   <tabstop>systemIconSize</tabstop>
@@ -1698,6 +1753,7 @@
   <tabstop>matchTitleBarToApplicationColor</tabstop>
   <tabstop>drawBackgroundGradient</tabstop>
   <tabstop>drawTitleBarSeparator</tabstop>
+  <tabstop>titleBarSeparatorThickness</tabstop>
   <tabstop>boldTitle</tabstop>
   <tabstop>underlineTitle</tabstop>
   <tabstop>cornerRadius</tabstop>
@@ -1705,11 +1761,11 @@
   <tabstop>useTitleBarColorForAllBorders</tabstop>
   <tabstop>drawBorderOnMaximizedWindows</tabstop>
   <tabstop>windowOutlineStyleButton</tabstop>
-  <tabstop>colorizeWindowOutlineWithButton</tabstop>
   <tabstop>shadowStyleButton</tabstop>
   <tabstop>animationsEnabled</tabstop>
   <tabstop>animationsSpeedRelativeSystem</tabstop>
   <tabstop>klassy_logo</tabstop>
+  <tabstop>tabWidget</tabstop>
  </tabstops>
  <resources>
   <include location="klassydecoration_config.qrc"/>
@@ -1728,6 +1784,38 @@
     <hint type="destinationlabel">
      <x>102</x>
      <y>287</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>drawTitleBarSeparator</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>label_2</receiver>
+   <slot>setEnabled(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>209</x>
+     <y>294</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>417</x>
+     <y>297</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>drawTitleBarSeparator</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>titleBarSeparatorThickness</receiver>
+   <slot>setEnabled(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>325</x>
+     <y>286</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>526</x>
+     <y>292</y>
     </hint>
    </hints>
   </connection>

@@ -7,7 +7,7 @@
     <x>0</x>
     <y>0</y>
     <width>580</width>
-    <height>584</height>
+    <height>608</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -52,6 +52,55 @@
        </item>
       </layout>
      </item>
+     <item>
+      <widget class="QGroupBox" name="groupBox">
+       <property name="title">
+        <string/>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_4">
+        <item>
+         <widget class="QCheckBox" name="colorizeWindowOutlineWithButton">
+          <property name="text">
+           <string>Colourize with highlighted button's colour</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QFormLayout" name="formLayout">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_21">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="text">
+             <string>Thickness when colourized:</string>
+            </property>
+            <property name="buddy">
+             <cstring>windowOutlineThicknessColorized</cstring>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QDoubleSpinBox" name="windowOutlineThicknessColorized">
+            <property name="enabled">
+             <bool>false</bool>
+            </property>
+            <property name="minimum">
+             <double>0.500000000000000</double>
+            </property>
+            <property name="maximum">
+             <double>10.000000000000000</double>
+            </property>
+            <property name="singleStep">
+             <double>0.050000000000000</double>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </widget>
+     </item>
     </layout>
    </item>
    <item>
@@ -60,18 +109,44 @@
       <string>Active Window</string>
      </property>
      <layout class="QGridLayout" name="gridLayout">
-      <item row="0" column="3">
-       <spacer name="horizontalSpacer">
-        <property name="orientation">
-         <enum>Qt::Orientation::Horizontal</enum>
-        </property>
-        <property name="sizeHint" stdset="0">
-         <size>
-          <width>40</width>
-          <height>20</height>
-         </size>
-        </property>
-       </spacer>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="windowOutlineStyleActive">
+        <item>
+         <property name="text">
+          <string>None</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Shadow colour</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Contrast</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Accent colour</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Contrast blended with accent colour</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Custom colour</string>
+         </property>
+        </item>
+        <item>
+         <property name="text">
+          <string>Contrast blended with custom colour</string>
+         </property>
+        </item>
+       </widget>
       </item>
       <item row="0" column="2">
        <widget class="QPushButton" name="lockWindowOutlineStyleActive">
@@ -91,6 +166,19 @@
          <bool>true</bool>
         </property>
        </widget>
+      </item>
+      <item row="0" column="3">
+       <spacer name="horizontalSpacer">
+        <property name="orientation">
+         <enum>Qt::Orientation::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
       </item>
       <item row="0" column="0">
        <widget class="QLabel" name="label">
@@ -1231,45 +1319,6 @@
           </item>
          </layout>
         </widget>
-       </widget>
-      </item>
-      <item row="0" column="1">
-       <widget class="QComboBox" name="windowOutlineStyleActive">
-        <item>
-         <property name="text">
-          <string>None</string>
-         </property>
-        </item>
-        <item>
-         <property name="text">
-          <string>Shadow colour</string>
-         </property>
-        </item>
-        <item>
-         <property name="text">
-          <string>Contrast</string>
-         </property>
-        </item>
-        <item>
-         <property name="text">
-          <string>Accent colour</string>
-         </property>
-        </item>
-        <item>
-         <property name="text">
-          <string>Contrast blended with accent colour</string>
-         </property>
-        </item>
-        <item>
-         <property name="text">
-          <string>Custom colour</string>
-         </property>
-        </item>
-        <item>
-         <property name="text">
-          <string>Contrast blended with custom colour</string>
-         </property>
-        </item>
        </widget>
       </item>
      </layout>
@@ -2527,6 +2576,8 @@
  </customwidgets>
  <tabstops>
   <tabstop>windowOutlineThickness</tabstop>
+  <tabstop>colorizeWindowOutlineWithButton</tabstop>
+  <tabstop>windowOutlineThicknessColorized</tabstop>
   <tabstop>windowOutlineStyleActive</tabstop>
   <tabstop>lockWindowOutlineStyleActive</tabstop>
   <tabstop>windowOutlineShadowColorOpacity</tabstop>
@@ -2609,12 +2660,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>177</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>208</y>
+     <x>106</x>
+     <y>180</y>
     </hint>
    </hints>
   </connection>
@@ -2625,12 +2676,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>177</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>431</y>
+     <x>95</x>
+     <y>423</y>
     </hint>
    </hints>
   </connection>
@@ -2641,12 +2692,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>177</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>461</y>
+     <x>106</x>
+     <y>426</y>
     </hint>
    </hints>
   </connection>
@@ -2657,12 +2708,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>208</y>
+     <x>106</x>
+     <y>180</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>177</y>
     </hint>
    </hints>
   </connection>
@@ -2673,12 +2724,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>208</y>
+     <x>106</x>
+     <y>180</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>431</y>
+     <x>95</x>
+     <y>423</y>
     </hint>
    </hints>
   </connection>
@@ -2689,12 +2740,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>208</y>
+     <x>106</x>
+     <y>180</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>461</y>
+     <x>106</x>
+     <y>426</y>
     </hint>
    </hints>
   </connection>
@@ -2705,12 +2756,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>431</y>
+     <x>95</x>
+     <y>423</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>177</y>
     </hint>
    </hints>
   </connection>
@@ -2721,12 +2772,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>431</y>
+     <x>95</x>
+     <y>423</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>208</y>
+     <x>106</x>
+     <y>180</y>
     </hint>
    </hints>
   </connection>
@@ -2737,12 +2788,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>431</y>
+     <x>95</x>
+     <y>423</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>461</y>
+     <x>106</x>
+     <y>426</y>
     </hint>
    </hints>
   </connection>
@@ -2753,12 +2804,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>461</y>
+     <x>106</x>
+     <y>426</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>177</y>
     </hint>
    </hints>
   </connection>
@@ -2769,12 +2820,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>461</y>
+     <x>106</x>
+     <y>426</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>208</y>
+     <x>106</x>
+     <y>180</y>
     </hint>
    </hints>
   </connection>
@@ -2785,12 +2836,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>461</y>
+     <x>106</x>
+     <y>426</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>431</y>
+     <x>95</x>
+     <y>423</y>
     </hint>
    </hints>
   </connection>
@@ -2801,12 +2852,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>207</y>
+     <x>95</x>
+     <y>189</y>
     </hint>
     <hint type="destinationlabel">
-     <x>262</x>
-     <y>237</y>
+     <x>105</x>
+     <y>191</y>
     </hint>
    </hints>
   </connection>
@@ -2817,12 +2868,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>262</x>
-     <y>237</y>
+     <x>105</x>
+     <y>191</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>207</y>
+     <x>95</x>
+     <y>189</y>
     </hint>
    </hints>
   </connection>
@@ -2833,12 +2884,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>460</y>
+     <x>95</x>
+     <y>435</y>
     </hint>
     <hint type="destinationlabel">
-     <x>262</x>
-     <y>490</y>
+     <x>105</x>
+     <y>437</y>
     </hint>
    </hints>
   </connection>
@@ -2849,12 +2900,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>262</x>
-     <y>490</y>
+     <x>105</x>
+     <y>437</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>460</y>
+     <x>95</x>
+     <y>435</y>
     </hint>
    </hints>
   </connection>
@@ -2865,12 +2916,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>179</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>209</y>
+     <x>106</x>
+     <y>184</y>
     </hint>
    </hints>
   </connection>
@@ -2881,12 +2932,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>209</y>
+     <x>106</x>
+     <y>184</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>178</y>
+     <x>95</x>
+     <y>179</y>
     </hint>
    </hints>
   </connection>
@@ -2897,12 +2948,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>333</x>
-     <y>407</y>
+     <x>95</x>
+     <y>425</y>
     </hint>
     <hint type="destinationlabel">
-     <x>177</x>
-     <y>454</y>
+     <x>106</x>
+     <y>430</y>
     </hint>
    </hints>
   </connection>
@@ -2913,12 +2964,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>177</x>
-     <y>454</y>
+     <x>106</x>
+     <y>430</y>
     </hint>
     <hint type="destinationlabel">
-     <x>333</x>
-     <y>407</y>
+     <x>95</x>
+     <y>425</y>
     </hint>
    </hints>
   </connection>
@@ -2929,12 +2980,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>406</x>
-     <y>185</y>
+     <x>95</x>
+     <y>179</y>
     </hint>
     <hint type="destinationlabel">
-     <x>261</x>
-     <y>223</y>
+     <x>106</x>
+     <y>184</y>
     </hint>
    </hints>
   </connection>
@@ -2945,12 +2996,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>261</x>
-     <y>223</y>
+     <x>106</x>
+     <y>184</y>
     </hint>
     <hint type="destinationlabel">
-     <x>406</x>
-     <y>185</y>
+     <x>95</x>
+     <y>179</y>
     </hint>
    </hints>
   </connection>
@@ -2962,11 +3013,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>95</x>
-     <y>394</y>
+     <y>425</y>
     </hint>
     <hint type="destinationlabel">
      <x>106</x>
-     <y>399</y>
+     <y>430</y>
     </hint>
    </hints>
   </connection>
@@ -2978,11 +3029,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>106</x>
-     <y>399</y>
+     <y>430</y>
     </hint>
     <hint type="destinationlabel">
      <x>95</x>
-     <y>394</y>
+     <y>425</y>
     </hint>
    </hints>
   </connection>
@@ -2994,11 +3045,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>95</x>
-     <y>145</y>
+     <y>183</y>
     </hint>
     <hint type="destinationlabel">
      <x>106</x>
-     <y>148</y>
+     <y>186</y>
     </hint>
    </hints>
   </connection>
@@ -3010,11 +3061,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>106</x>
-     <y>148</y>
+     <y>186</y>
     </hint>
     <hint type="destinationlabel">
      <x>95</x>
-     <y>145</y>
+     <y>183</y>
     </hint>
    </hints>
   </connection>
@@ -3026,11 +3077,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>95</x>
-     <y>398</y>
+     <y>429</y>
     </hint>
     <hint type="destinationlabel">
      <x>106</x>
-     <y>401</y>
+     <y>432</y>
     </hint>
    </hints>
   </connection>
@@ -3042,11 +3093,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>106</x>
-     <y>401</y>
+     <y>432</y>
     </hint>
     <hint type="destinationlabel">
      <x>95</x>
-     <y>398</y>
+     <y>429</y>
     </hint>
    </hints>
   </connection>
@@ -3057,12 +3108,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>332</x>
-     <y>187</y>
+     <x>95</x>
+     <y>183</y>
     </hint>
     <hint type="destinationlabel">
-     <x>177</x>
-     <y>226</y>
+     <x>106</x>
+     <y>186</y>
     </hint>
    </hints>
   </connection>
@@ -3073,12 +3124,12 @@
    <slot>setValue(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>177</x>
-     <y>226</y>
+     <x>106</x>
+     <y>186</y>
     </hint>
     <hint type="destinationlabel">
-     <x>332</x>
-     <y>187</y>
+     <x>95</x>
+     <y>183</y>
     </hint>
    </hints>
   </connection>
@@ -3090,11 +3141,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>95</x>
-     <y>398</y>
+     <y>429</y>
     </hint>
     <hint type="destinationlabel">
      <x>106</x>
-     <y>401</y>
+     <y>432</y>
     </hint>
    </hints>
   </connection>
@@ -3106,11 +3157,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>106</x>
-     <y>401</y>
+     <y>432</y>
     </hint>
     <hint type="destinationlabel">
      <x>95</x>
-     <y>398</y>
+     <y>429</y>
     </hint>
    </hints>
   </connection>
@@ -3121,8 +3172,8 @@
    <slot>setCurrentIndex(int)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>396</x>
-     <y>117</y>
+     <x>418</x>
+     <y>158</y>
     </hint>
     <hint type="destinationlabel">
      <x>437</x>
@@ -3157,8 +3208,8 @@
      <y>374</y>
     </hint>
     <hint type="destinationlabel">
-     <x>451</x>
-     <y>117</y>
+     <x>471</x>
+     <y>159</y>
     </hint>
    </hints>
   </connection>
@@ -3169,8 +3220,8 @@
    <slot>setChecked(bool)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>451</x>
-     <y>117</y>
+     <x>471</x>
+     <y>159</y>
     </hint>
     <hint type="destinationlabel">
      <x>471</x>
@@ -3186,11 +3237,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>99</x>
-     <y>135</y>
+     <y>173</y>
     </hint>
     <hint type="destinationlabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
    </hints>
   </connection>
@@ -3202,11 +3253,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
     <hint type="destinationlabel">
      <x>99</x>
-     <y>135</y>
+     <y>173</y>
     </hint>
    </hints>
   </connection>
@@ -3217,12 +3268,12 @@
    <slot>setChecked(bool)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>221</x>
-     <y>136</y>
+     <x>99</x>
+     <y>173</y>
     </hint>
     <hint type="destinationlabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
    </hints>
   </connection>
@@ -3234,11 +3285,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
     <hint type="destinationlabel">
-     <x>221</x>
-     <y>136</y>
+     <x>99</x>
+     <y>173</y>
     </hint>
    </hints>
   </connection>
@@ -3250,11 +3301,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>99</x>
-     <y>135</y>
+     <y>173</y>
     </hint>
     <hint type="destinationlabel">
-     <x>221</x>
-     <y>136</y>
+     <x>99</x>
+     <y>173</y>
     </hint>
    </hints>
   </connection>
@@ -3265,12 +3316,12 @@
    <slot>setChecked(bool)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>221</x>
-     <y>136</y>
+     <x>99</x>
+     <y>173</y>
     </hint>
     <hint type="destinationlabel">
      <x>99</x>
-     <y>135</y>
+     <y>173</y>
     </hint>
    </hints>
   </connection>
@@ -3282,11 +3333,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
     <hint type="destinationlabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
    </hints>
   </connection>
@@ -3298,11 +3349,11 @@
    <hints>
     <hint type="sourcelabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
     <hint type="destinationlabel">
      <x>99</x>
-     <y>388</y>
+     <y>419</y>
     </hint>
    </hints>
   </connection>
@@ -3313,12 +3364,12 @@
    <slot>setDisabled(bool)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>81</x>
-     <y>151</y>
+     <x>101</x>
+     <y>177</y>
     </hint>
     <hint type="destinationlabel">
-     <x>242</x>
-     <y>225</y>
+     <x>105</x>
+     <y>191</y>
     </hint>
    </hints>
   </connection>
@@ -3329,12 +3380,12 @@
    <slot>setDisabled(bool)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>181</x>
-     <y>396</y>
+     <x>107</x>
+     <y>423</y>
     </hint>
     <hint type="destinationlabel">
-     <x>353</x>
-     <y>442</y>
+     <x>95</x>
+     <y>435</y>
     </hint>
    </hints>
   </connection>
@@ -3345,12 +3396,12 @@
    <slot>setDisabled(bool)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>91</x>
-     <y>392</y>
+     <x>107</x>
+     <y>423</y>
     </hint>
     <hint type="destinationlabel">
-     <x>172</x>
-     <y>470</y>
+     <x>105</x>
+     <y>437</y>
     </hint>
    </hints>
   </connection>
@@ -3361,12 +3412,44 @@
    <slot>setDisabled(bool)</slot>
    <hints>
     <hint type="sourcelabel">
-     <x>242</x>
-     <y>149</y>
+     <x>107</x>
+     <y>177</y>
     </hint>
     <hint type="destinationlabel">
-     <x>335</x>
-     <y>192</y>
+     <x>95</x>
+     <y>189</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>colorizeWindowOutlineWithButton</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>label_21</receiver>
+   <slot>setEnabled(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>300</x>
+     <y>25</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>316</x>
+     <y>57</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>colorizeWindowOutlineWithButton</sender>
+   <signal>toggled(bool)</signal>
+   <receiver>windowOutlineThicknessColorized</receiver>
+   <slot>setEnabled(bool)</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>490</x>
+     <y>26</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>497</x>
+     <y>59</y>
     </hint>
    </hints>
   </connection>

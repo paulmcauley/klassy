@@ -251,17 +251,17 @@ QColor Decoration::overriddenOutlineColorAnimateOut(const QColor &destinationCol
         c->isActive() ? originalColor = m_originalWindowOutlineActivePreOverride : originalColor = m_originalWindowOutlineInactivePreOverride;
 
         if (originalColor.isValid() && destinationColor.isValid()) {
-            if (m_overrideOutlineAnimationProgress == 1)
+            if (qFuzzyCompare(m_overrideOutlineAnimationProgress, 1.0))
                 m_animateOutOverriddenWindowOutline = false;
             return KColorUtils::mix(originalColor, destinationColor, m_overrideOutlineAnimationProgress);
         } else if (originalColor.isValid()) {
             QColor color = originalColor;
             color.setAlphaF(originalColor.alphaF() * (1.0 - m_overrideOutlineAnimationProgress));
-            if (m_overrideOutlineAnimationProgress == 1)
+            if (qFuzzyCompare(m_overrideOutlineAnimationProgress, 1.0))
                 m_animateOutOverriddenWindowOutline = false;
             return color;
         } else {
-            if (m_overrideOutlineAnimationProgress == 1)
+            if (qFuzzyCompare(m_overrideOutlineAnimationProgress, 1.0))
                 m_animateOutOverriddenWindowOutline = false;
             return QColor();
         }
@@ -379,7 +379,7 @@ bool Decoration::init()
     });
     connect(c, &KDecoration3::DecoratedWindow::keepAboveChanged, this, [this]() {
         if (m_internalSettings->colorizeWindowOutlineWithButton()) {
-            updateWindowOutline();
+            updateWindowOutline(true);
         }
     });
     connect(c, &KDecoration3::DecoratedWindow::keepBelowChanged, this, &Decoration::recalculateBorders); // in case EnumHideTitleBar::KeptBehind
@@ -1847,13 +1847,19 @@ std::shared_ptr<KDecoration3::DecorationShadow> Decoration::createShadowObject(Q
 
 void Decoration::updateWindowOutline(bool override)
 {
+    auto c = window();
     if (isMaximized() || (windowOutlineNone() && !override)) {
         setBorderOutline(KDecoration3::BorderOutline());
     } else {
         setWindowOutlineColor();
         if (m_windowOutline.isValid()) {
-            const qreal thickness = std::max(KDecoration3::pixelSize(window()->nextScale()),
-                                             KDecoration3::snapToPixelGrid(m_internalSettings->windowOutlineThickness(), window()->nextScale()));
+            bool colorizedByButton = false;
+            if (m_internalSettings->colorizeWindowOutlineWithButton() && override && (m_windowOutlineOverride.isValid() || c->isKeepAbove())) {
+                colorizedByButton = true;
+            }
+            const qreal thickness = KDecoration3::snapToPixelGrid(colorizedByButton ? m_internalSettings->windowOutlineThicknessColorized()
+                                                                                    : m_internalSettings->windowOutlineThickness(),
+                                                                  window()->nextScale());
 
             // set clipped corners
             qreal bottomLeftRadius = 0;
@@ -1961,8 +1967,8 @@ void Decoration::setWindowOutlineColor()
     // the existing thin window outline colour is stored in-case it is overridden in the future and needed by an animation
     if (!m_windowOutlineOverride.isValid()) { // non-override
         c->isActive() ? m_originalWindowOutlineActivePreOverride = m_windowOutline : m_originalWindowOutlineInactivePreOverride = m_windowOutline;
-    } else if ((m_overrideWindowOutlineFromButtonAnimation->state() == QAbstractAnimation::Running) && m_overrideOutlineAnimationProgress == 1) {
-        // only buffer the override colour once it has finished animating -- used for the override out animation, and when mouse moves from one overrride
+    } else if ((m_overrideWindowOutlineFromButtonAnimation->state() == QAbstractAnimation::Running) && qFuzzyCompare(m_overrideOutlineAnimationProgress, 1.0)) {
+        // only buffer the override colour once it has finished animating -- used for the override out animation, and when mouse moves from one override
         // colour to another
         c->isActive() ? m_originalWindowOutlineActivePreOverride = m_windowOutline : m_originalWindowOutlineInactivePreOverride = m_windowOutline;
     }
@@ -2008,7 +2014,7 @@ void Decoration::setScaledTitleBarMargins(const bool nextScale)
     scaledTitleBarTopMargin = KDecoration3::snapToPixelGrid(m_x11Scale * topMargin, scale);
     scaledTitleBarBottomMargin = KDecoration3::snapToPixelGrid(m_x11Scale * bottomMargin, scale);
 
-    scaledTitleBarSeparatorHeight = KDecoration3::snapToPixelGrid(1 * m_x11Scale, scale);
+    scaledTitleBarSeparatorHeight = KDecoration3::snapToPixelGrid(m_internalSettings->titleBarSeparatorThickness() * m_x11Scale, scale);
 
     scaledTitleBarLeftMarginMaximizedHorizontally = KDecoration3::snapToPixelGrid(qreal(m_internalSettings->titleBarLeftMargin()) * qreal(m_x11Scale), scale);
     scaledTitleBarRightMarginMaximizedHorizontally = KDecoration3::snapToPixelGrid(qreal(m_internalSettings->titleBarRightMargin()) * qreal(m_x11Scale), scale);
