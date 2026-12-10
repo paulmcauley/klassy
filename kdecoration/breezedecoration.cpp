@@ -1703,6 +1703,14 @@ void Decoration::paintTitleBar(QPainter *painter, const QRectF &repaintRegion)
             if (bool(separatorHeight) && separator.isValid()) {
                 QPen p(separator);
                 p.setWidthF(separatorHeight);
+                qreal cornerSubtraction = 0;
+                qreal cornerSeparatorRatio = m_appMenuBarButtonCornerRadius / separatorHeight;
+                if (cornerSeparatorRatio > 2) {
+                    cornerSubtraction = m_appMenuBarButtonCornerRadius / 2;
+                } else if (cornerSeparatorRatio > 1) {
+                    cornerSubtraction = m_appMenuBarButtonCornerRadius / 3;
+                }
+
                 p.setCapStyle(Qt::FlatCap);
                 painter->setPen(p);
 
@@ -1714,14 +1722,13 @@ void Decoration::paintTitleBar(QPainter *painter, const QRectF &repaintRegion)
                 qreal subtractBottomLeft = 0;
                 if (notAtLeftEdge) {
                     sides |= SideLeft;
-
                 } else if (!maximized) {
-                    subtractTopLeft = m_appMenuBarButtonCornerRadius / 2;
+                    subtractTopLeft = cornerSubtraction;
                 }
                 if (notAtRightEdge) {
                     sides |= SideRight;
                 } else if (!maximized) {
-                    subtractTopRight = m_appMenuBarButtonCornerRadius / 2;
+                    subtractTopRight = cornerSubtraction;
                 }
                 QPainterPath visibleAppMenuBarPathOutline = GeometryTools::roundedPath(visibleAppMenuBarRect.adjusted(0, separatorHeight / 2, 0, 0),
                                                                                        corners,
