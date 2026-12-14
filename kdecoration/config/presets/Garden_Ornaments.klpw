@@ -1,5 +1,5 @@
 [Klassy Window Decoration Preset File]
-version=6.7.4.git
+version=6.7.4
 
 [Windeco Preset Garden Ornaments]
 AdjustBackgroundColorOnPoorContrastActive=true
@@ -81,6 +81,8 @@ LockTitleBarLeftRightMargins=true
 LockTitleBarTopBottomMargins=true
 LockWindowOutlineCustomColorActiveInactive=true
 LockWindowOutlineStyleActiveInactive=true
+LongPressCloseMinimizeToTray=false
+LongPressMinimizeAllOthers=true
 MatchTitleBarToApplicationColor=true
 NegativeCloseBackgroundHoverPressActive=false
 NegativeCloseBackgroundHoverPressInactive=false
@@ -146,6 +148,7 @@ TitleBarLeftMargin=8
 TitleBarOpacityActive=100
 TitleBarOpacityInactive=100
 TitleBarRightMargin=8
+TitleBarSeparatorThickness=2
 TitleBarTopMargin=6
 TitleSidePadding=4
 UnderlineTitle=false
@@ -184,3 +187,4 @@ WindowOutlineShadowColorOpacity=20
 WindowOutlineStyleActive=Contrast
 WindowOutlineStyleInactive=Contrast
 WindowOutlineThickness=1
+WindowOutlineThicknessColorized=2
