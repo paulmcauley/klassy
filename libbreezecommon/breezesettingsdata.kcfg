@@ -420,7 +420,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>72</default>
+        <default>85</default>
         <min>0</min>
         <max>100</max>
     </entry>
