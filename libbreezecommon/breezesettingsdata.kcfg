@@ -830,7 +830,7 @@
         <default>true</default>
     </entry>
 
-    <entry name="longPressCloseMinimizeToTray" type = "Bool">
+    <entry name="LongPressCloseMinimizeToTray" type = "Bool">
         <default>false</default>
     </entry>
 

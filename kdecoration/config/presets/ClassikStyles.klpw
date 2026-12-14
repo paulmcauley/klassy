@@ -1,5 +1,5 @@
 [Klassy Window Decoration Preset File]
-version=6.7.4.git
+version=6.7.4
 
 [Windeco Preset ClassikStyles]
 AdjustBackgroundColorOnPoorContrastActive=true
@@ -81,6 +81,8 @@ LockTitleBarLeftRightMargins=true
 LockTitleBarTopBottomMargins=true
 LockWindowOutlineCustomColorActiveInactive=true
 LockWindowOutlineStyleActiveInactive=true
+LongPressCloseMinimizeToTray=false
+LongPressMinimizeAllOthers=true
 MatchTitleBarToApplicationColor=false
 NegativeCloseBackgroundHoverPressActive=false
 NegativeCloseBackgroundHoverPressInactive=false
@@ -146,6 +148,7 @@ TitleBarLeftMargin=0
 TitleBarOpacityActive=100
 TitleBarOpacityInactive=100
 TitleBarRightMargin=0
+TitleBarSeparatorThickness=2
 TitleBarTopMargin=4
 TitleSidePadding=4
 UnderlineTitle=false
@@ -184,3 +187,4 @@ WindowOutlineShadowColorOpacity=20
 WindowOutlineStyleActive=ShadowColor
 WindowOutlineStyleInactive=ShadowColor
 WindowOutlineThickness=1
+WindowOutlineThicknessColorized=2
