@@ -3,12 +3,11 @@
 # This file is distributed under the same license as the PACKAGE package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-21 12:01+0100\n"
+"POT-Creation-Date: 2026-12-14 20:54+0000\n"
 "PO-Revision-Date: 2026-11-04 18:12+0800\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -218,19 +217,20 @@ msgstr "始终显示"
 #: ui/breezestyleconfig.ui:209
 #, kde-format
 msgid "<version>"
-msgstr ""
+msgstr "<version>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_24)
 #: ui/breezestyleconfig.ui:219
 #, kde-format
 msgid ""
-"<html><head/><body><p><a href=\"https://github.com/paulmcauley/"
-"klassy\"><span style=\" text-decoration: underline; color:#2980b9;\">Source "
+"<html><head/><body><p><a "
+"href=\"https://github.com/paulmcauley/klassy\"><span style=\" text-"
+"decoration: underline; color:#2980b9;\">Source "
 "code</span></a></p></body></html>"
 msgstr ""
-"<html><head/><body><p><a href=\"https://github.com/paulmcauley/"
-"klassy\"><span style=\" text-decoration: underline; color:#2980b9;\">源码</"
-"span></a></p></body></html>"
+"<html><head/><body><p><a "
+"href=\"https://github.com/paulmcauley/klassy\"><span style=\" text-"
+"decoration: underline; color:#2980b9;\">源码</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, _buttonGradient)
 #: ui/breezestyleconfig.ui:246
@@ -342,22 +342,28 @@ msgstr "箭头与滑之间的间距："
 msgid "Auto-hide arrows"
 msgstr "自动隐藏箭头"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, _scrollBarSubLineButtons)
-#. i18n: ectx: property (text), item, widget (QComboBox, _scrollBarAddLineButtons)
+#. i18n: ectx: property (text), item, widget (QComboBox,
+#. _scrollBarSubLineButtons)
+#. i18n: ectx: property (text), item, widget (QComboBox,
+#. _scrollBarAddLineButtons)
 #: ui/breezestyleconfig.ui:583 ui/breezestyleconfig.ui:615
 #, kde-format
 msgid "No Buttons"
 msgstr "无按钮"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, _scrollBarSubLineButtons)
-#. i18n: ectx: property (text), item, widget (QComboBox, _scrollBarAddLineButtons)
+#. i18n: ectx: property (text), item, widget (QComboBox,
+#. _scrollBarSubLineButtons)
+#. i18n: ectx: property (text), item, widget (QComboBox,
+#. _scrollBarAddLineButtons)
 #: ui/breezestyleconfig.ui:588 ui/breezestyleconfig.ui:620
 #, kde-format
 msgid "One Button"
 msgstr "单按钮"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, _scrollBarSubLineButtons)
-#. i18n: ectx: property (text), item, widget (QComboBox, _scrollBarAddLineButtons)
+#. i18n: ectx: property (text), item, widget (QComboBox,
+#. _scrollBarSubLineButtons)
+#. i18n: ectx: property (text), item, widget (QComboBox,
+#. _scrollBarAddLineButtons)
 #: ui/breezestyleconfig.ui:593 ui/breezestyleconfig.ui:625
 #, kde-format
 msgid "Two Buttons"
@@ -393,7 +399,8 @@ msgstr "鼠标悬停时的滑块厚度(&K)："
 msgid "Slider thickness when mouse &is not over:"
 msgstr "鼠标未悬停时的滑块厚度(&I)："
 
-#. i18n: ectx: property (suffix), widget (QSpinBox, _scrollBarSliderThicknessMouseNotOverPercent)
+#. i18n: ectx: property (suffix), widget (QSpinBox,
+#. _scrollBarSliderThicknessMouseNotOverPercent)
 #: ui/breezestyleconfig.ui:724
 #, no-c-format, kde-format
 msgid " %"
@@ -443,9 +450,8 @@ msgid ""
 "global menu (Application Menu) widget. Menus of application windows always "
 "use the KDE application colour scheme.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>仅影响 Plasma 的菜单，例如面板的全局菜单（应用程序菜"
-"单）小部件。应用程序窗口的菜单始终使用 KDE 应用程序配色方案。</p></body></"
-"html>"
+"<html><head/><body><p>仅影响 Plasma 的菜单，例如面板的全局菜单（应用程序菜单）小部件。应用程序窗口的菜单始终使用 KDE "
+"应用程序配色方案。</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, _menuUsePlasmaTheme)
 #: ui/breezestyleconfig.ui:944
