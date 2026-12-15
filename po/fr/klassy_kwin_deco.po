@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Klassy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-21 12:01+0100\n"
-"PO-Revision-Date: 2026-10-21 20:20+0200\n"
+"POT-Creation-Date: 2026-12-14 20:54+0000\n"
+"PO-Revision-Date: 2026-12-15 10:38+0100\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: fr_FR\n"
@@ -23,37 +23,37 @@ msgstr ""
 msgid "&Presets..."
 msgstr "&Pré-réglages..."
 
-#: config/breezeconfigwidget.cpp:562
+#: config/breezeconfigwidget.cpp:560
 #, kde-format
 msgid "Button Colours — Klassy Settings"
 msgstr "Couleur de bouton — Paramètres Klassy"
 
-#: config/breezeconfigwidget.cpp:569
+#: config/breezeconfigwidget.cpp:567
 #, kde-format
 msgid "Button Behaviour — Klassy Settings"
 msgstr "Comportement de bouton — Paramètres Klassy"
 
-#: config/breezeconfigwidget.cpp:575
+#: config/breezeconfigwidget.cpp:573
 #, kde-format
 msgid "Titlebar Spacing — Klassy Settings"
 msgstr "Espacement de la barre titre — Paramètres Klassy"
 
-#: config/breezeconfigwidget.cpp:581
+#: config/breezeconfigwidget.cpp:579
 #, kde-format
 msgid "Titlebar Opacity — Klassy Settings"
 msgstr "Opacité de la barre titre — Paramètres Klassy"
 
-#: config/breezeconfigwidget.cpp:587
+#: config/breezeconfigwidget.cpp:585
 #, kde-format
 msgid "Shadow Style — Klassy Settings"
 msgstr "Style d'ombre — Paramètres Klassy"
 
-#: config/breezeconfigwidget.cpp:593
+#: config/breezeconfigwidget.cpp:591
 #, kde-format
 msgid "Window Outline Style — Klassy Settings"
 msgstr "Style du contour de fenêtre — Paramètres Klassy"
 
-#: config/breezeconfigwidget.cpp:599
+#: config/breezeconfigwidget.cpp:597
 #, kde-format
 msgid "Presets — Klassy Settings"
 msgstr "Pré-réglages — Paramètres Klassy"
@@ -287,13 +287,13 @@ msgstr " %"
 #. i18n: ectx: property (text), widget (QLabel, label_16)
 #: config/buttoncolors.cpp:477 config/ui/buttoncolors.ui:228
 #: config/ui/buttoncolors.ui:514 config/ui/buttoncolors.ui:1006
-#: config/ui/buttoncolors.ui:1292 config/ui/windowoutlinestyle.ui:119
-#: config/ui/windowoutlinestyle.ui:325 config/ui/windowoutlinestyle.ui:493
-#: config/ui/windowoutlinestyle.ui:653 config/ui/windowoutlinestyle.ui:859
-#: config/ui/windowoutlinestyle.ui:1036 config/ui/windowoutlinestyle.ui:1543
-#: config/ui/windowoutlinestyle.ui:1601 config/ui/windowoutlinestyle.ui:1763
-#: config/ui/windowoutlinestyle.ui:1923 config/ui/windowoutlinestyle.ui:2253
-#: config/ui/windowoutlinestyle.ui:2391
+#: config/ui/buttoncolors.ui:1292 config/ui/windowoutlinestyle.ui:207
+#: config/ui/windowoutlinestyle.ui:413 config/ui/windowoutlinestyle.ui:581
+#: config/ui/windowoutlinestyle.ui:741 config/ui/windowoutlinestyle.ui:947
+#: config/ui/windowoutlinestyle.ui:1124 config/ui/windowoutlinestyle.ui:1592
+#: config/ui/windowoutlinestyle.ui:1650 config/ui/windowoutlinestyle.ui:1812
+#: config/ui/windowoutlinestyle.ui:1972 config/ui/windowoutlinestyle.ui:2302
+#: config/ui/windowoutlinestyle.ui:2440
 #, kde-format
 msgid "Opacity:"
 msgstr "Opacité :"
@@ -784,10 +784,10 @@ msgstr "Générer icônes système — Paramètres Klassy"
 #. i18n: ectx: property (windowTitle), widget (QDialog, ButtonSizing)
 #. i18n: ectx: property (windowTitle), widget (QDialog, ShadowStyle)
 #. i18n: ectx: property (windowTitle), widget (QDialog, TitleBarOpacity)
-#. i18n: ectx: property (windowTitle), widget (QDialog, WindowOutlineStyle)
 #. i18n: ectx: property (windowTitle), widget (QDialog, ButtonBehaviour)
 #. i18n: ectx: property (windowTitle), widget (QDialog, TitleBarSpacing)
 #. i18n: ectx: property (windowTitle), widget (QDialog, KlassyExceptionDialog)
+#. i18n: ectx: property (windowTitle), widget (QDialog, WindowOutlineStyle)
 #: config/ui/addpreset.ui:14 config/ui/breezeexceptiondialog.ui:14
 #: config/ui/buttonbehaviour.ui:14 config/ui/buttoncolors.ui:14
 #: config/ui/buttonsizing.ui:20 config/ui/loadpreset.ui:14
@@ -1033,19 +1033,19 @@ msgstr "Utiliser icônes système"
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
 #: config/ui/breezeconfigurationui.ui:564
 #, kde-format
-msgid "  Material (dynamic minimize)"
-msgstr "  Material (minimise dynamique)"
+msgid "  Cairn (dynamic minimize)"
+msgstr "  Cairn (minimise dynamique)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
 #: config/ui/breezeconfigurationui.ui:569
 #, kde-format
-msgid "  Material (centred minimize)"
-msgstr "  Material (minimise centré)"
+msgid "  Cairn (centred minimize)"
+msgstr "  Cairn (minimise centré)"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
 #: config/ui/breezeconfigurationui.ui:574
 #, kde-format
-msgid "  Material"
+msgid "  Cairn"
 msgstr ""
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
@@ -1057,59 +1057,11 @@ msgstr "  Oxygen / Breeze"
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
 #: config/ui/breezeconfigurationui.ui:588
 #, kde-format
-msgid "  Kite (dynamic minimize)"
-msgstr "  Kite (minimise dynamique)"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:597
-#, kde-format
-msgid "  Kite"
-msgstr ""
-
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:602
-#, kde-format
-msgid "  Traditional (dynamic minimize)"
-msgstr "  Traditionnel (minimise dynamique)"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:611
-#, kde-format
-msgid "  Traditional"
-msgstr "  Traditionnel"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:620
-#, kde-format
-msgid "  Metro"
-msgstr ""
-
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:629
-#, kde-format
-msgid "  Fluent"
-msgstr ""
-
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:634
-#, kde-format
 msgid "  Ark"
 msgstr ""
 
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:639
-#, kde-format
-msgid "  Kisweet (dynamic minimize)"
-msgstr "  Kisweet (minimise dynamique)"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, buttonIconStyle)
-#: config/ui/breezeconfigurationui.ui:644
-#, kde-format
-msgid "  Kisweet"
-msgstr ""
-
 #. i18n: ectx: property (text), widget (QLabel, label_6)
-#: config/ui/breezeconfigurationui.ui:675
+#: config/ui/breezeconfigurationui.ui:619
 #, kde-format
 msgid ""
 "&Icons: \n"
@@ -1117,19 +1069,19 @@ msgid ""
 msgstr "&Icônes : "
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonColorsButton)
-#: config/ui/breezeconfigurationui.ui:706
+#: config/ui/breezeconfigurationui.ui:650
 #, kde-format
 msgid "Button &Colours..."
 msgstr "&Couleurs de bouton..."
 
 #. i18n: ectx: property (text), widget (QLabel, version)
-#: config/ui/breezeconfigurationui.ui:758
+#: config/ui/breezeconfigurationui.ui:702
 #, kde-format
 msgid "<version>"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_24)
-#: config/ui/breezeconfigurationui.ui:774
+#: config/ui/breezeconfigurationui.ui:718
 #, kde-format
 msgid ""
 "<html><head/><body><p><a href=\"https://github.com/paulmcauley/"
@@ -1141,111 +1093,117 @@ msgstr ""
 "source</span></a></p></body></html>"
 
 #. i18n: ectx: property (text), widget (QPushButton, buttonSizingButton)
-#: config/ui/breezeconfigurationui.ui:814
+#: config/ui/breezeconfigurationui.ui:758
 #, kde-format
 msgid "Button Size && Spacing..."
 msgstr "Taille & Espacement des boutons..."
 
 #. i18n: ectx: property (text), widget (QPushButton, systemIconGenerationButton)
-#: config/ui/breezeconfigurationui.ui:861
+#: config/ui/breezeconfigurationui.ui:805
 #, kde-format
 msgid "System Icon Generation..."
 msgstr "Générer icônes système..."
 
 #. i18n: ectx: property (text), widget (QCheckBox, forceColorizeSystemIcons)
-#: config/ui/breezeconfigurationui.ui:887
+#: config/ui/breezeconfigurationui.ui:831
 #, kde-format
 msgid "Force-colourize icons"
 msgstr "Forcer la couleur"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_titlebar)
-#: config/ui/breezeconfigurationui.ui:967
+#: config/ui/breezeconfigurationui.ui:911
 #, kde-format
 msgid "&Titlebar"
 msgstr "Barre de &titre"
 
 #. i18n: ectx: property (text), widget (QPushButton, titleBarSpacingButton)
-#: config/ui/breezeconfigurationui.ui:1001
+#: config/ui/breezeconfigurationui.ui:945
 #, kde-format
 msgid "Titlebar &Spacing..."
 msgstr "E&spacement du titre..."
 
 #. i18n: ectx: property (text), widget (QPushButton, titleBarOpacityButton)
-#: config/ui/breezeconfigurationui.ui:1024
+#: config/ui/breezeconfigurationui.ui:968
 #, kde-format
 msgid "Titlebar &Opacity..."
 msgstr "&Opacité du titre..."
 
-#. i18n: ectx: property (text), widget (QCheckBox, matchTitleBarToApplicationColor)
 #. i18n: ectx: property (text), widget (QCheckBox, exceptionMatchTitleBarToApplicationColor)
-#: config/ui/breezeconfigurationui.ui:1050
+#. i18n: ectx: property (text), widget (QCheckBox, matchTitleBarToApplicationColor)
+#: config/ui/breezeconfigurationui.ui:994
 #: config/ui/breezeexceptiondialog.ui:171
 #, kde-format
 msgid "Match titlebar to application colour"
 msgstr "Barre de titre suivant la couleur de l'application"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: config/ui/breezeconfigurationui.ui:1073
+#: config/ui/breezeconfigurationui.ui:1017
 #, kde-format
 msgid "On active window:"
 msgstr "Fenêtre active :"
 
 #. i18n: ectx: property (text), widget (QCheckBox, drawBackgroundGradient)
-#: config/ui/breezeconfigurationui.ui:1080
+#: config/ui/breezeconfigurationui.ui:1024
 #, kde-format
 msgid "Draw titlebar background &gradient"
 msgstr "Afficher le dé&gradé dans la barre de titre"
 
 #. i18n: ectx: property (text), widget (QCheckBox, drawTitleBarSeparator)
-#: config/ui/breezeconfigurationui.ui:1087
+#: config/ui/breezeconfigurationui.ui:1033
 #, kde-format
 msgid "Draw separator under titlebar"
 msgstr "Afficher un séparateur sous la barre de titre"
 
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: config/ui/breezeconfigurationui.ui:1061
+#, kde-format
+msgid "Separator thickness:"
+msgstr "Taille du séparateur :"
+
 #. i18n: ectx: property (text), widget (QCheckBox, boldTitle)
-#: config/ui/breezeconfigurationui.ui:1094
+#: config/ui/breezeconfigurationui.ui:1101
 #, kde-format
 msgid "Make title bold"
 msgstr "Titre en gras"
 
 #. i18n: ectx: property (text), widget (QCheckBox, underlineTitle)
-#: config/ui/breezeconfigurationui.ui:1101
+#: config/ui/breezeconfigurationui.ui:1108
 #, kde-format
 msgid "Underline title"
 msgstr "Titre souligné"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_window)
-#: config/ui/breezeconfigurationui.ui:1122
+#: config/ui/breezeconfigurationui.ui:1129
 #, kde-format
 msgid "&Window"
 msgstr "Fe&nêtre"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
-#: config/ui/breezeconfigurationui.ui:1156
+#: config/ui/breezeconfigurationui.ui:1163
 #, kde-format
 msgid "Shadows"
 msgstr "Ombres"
 
 #. i18n: ectx: property (text), widget (QPushButton, shadowStyleButton)
-#: config/ui/breezeconfigurationui.ui:1189
+#: config/ui/breezeconfigurationui.ui:1196
 #, kde-format
 msgid "Shadow Style..."
 msgstr "Style d'ombre..."
 
 #. i18n: ectx: property (title), widget (QGroupBox, borders_groupBox)
-#: config/ui/breezeconfigurationui.ui:1202
+#: config/ui/breezeconfigurationui.ui:1209
 #, kde-format
 msgid "Borders"
 msgstr "Bordures"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useTitleBarColorForAllBorders)
-#: config/ui/breezeconfigurationui.ui:1223
+#: config/ui/breezeconfigurationui.ui:1230
 #, kde-format
 msgid "Use titlebar colour for all window borders"
 msgstr "Utiliser la couleur du titre pour toutes les bordures"
 
 #. i18n: ectx: property (text), widget (QCheckBox, drawBorderOnMaximizedWindows)
-#: config/ui/breezeconfigurationui.ui:1237
+#: config/ui/breezeconfigurationui.ui:1244
 #, kde-format
 msgid ""
 "Draw border on maximized windows\n"
@@ -1255,52 +1213,46 @@ msgstr ""
 "(les bordures doivent être activées pour le redimensionnement)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, Corners)
-#: config/ui/breezeconfigurationui.ui:1324
+#: config/ui/breezeconfigurationui.ui:1331
 #, kde-format
 msgid "Corners"
 msgstr "Coins"
 
 #. i18n: ectx: property (text), widget (QLabel, cornerRadiusIcon)
-#: config/ui/breezeconfigurationui.ui:1349
+#: config/ui/breezeconfigurationui.ui:1356
 #, kde-format
 msgid "Icon"
 msgstr "Icône"
 
 #. i18n: ectx: property (text), widget (QLabel, cornerRadiusLabel)
-#: config/ui/breezeconfigurationui.ui:1356
+#: config/ui/breezeconfigurationui.ui:1363
 #, kde-format
 msgid "&Corner Radius:"
 msgstr "Rayon des &coins :"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, roundAllCornersWhenNoBorders)
-#: config/ui/breezeconfigurationui.ui:1383
+#: config/ui/breezeconfigurationui.ui:1390
 #, kde-format
 msgid "<html><head/><body><p><br/></p></body></html>"
 msgstr ""
 
 #. i18n: ectx: property (text), widget (QCheckBox, roundAllCornersWhenNoBorders)
-#: config/ui/breezeconfigurationui.ui:1386
+#: config/ui/breezeconfigurationui.ui:1393
 #, kde-format
 msgid "Round all corners when no borders (clips window content)"
 msgstr "Arrondir tous les coins sans bordures (coupe la fenêtre)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
-#: config/ui/breezeconfigurationui.ui:1402
+#: config/ui/breezeconfigurationui.ui:1409
 #, kde-format
 msgid "Thin window outline"
 msgstr "Contour de fenêtre fin"
 
 #. i18n: ectx: property (text), widget (QPushButton, windowOutlineStyleButton)
-#: config/ui/breezeconfigurationui.ui:1435
+#: config/ui/breezeconfigurationui.ui:1442
 #, kde-format
 msgid "Window Outline Style..."
 msgstr "Style de contour..."
-
-#. i18n: ectx: property (text), widget (QCheckBox, colorizeWindowOutlineWithButton)
-#: config/ui/breezeconfigurationui.ui:1445
-#, kde-format
-msgid "Colourize with highlighted button's colour"
-msgstr "Coloriser avec la couleur du surlignage de bouton"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_animations)
 #: config/ui/breezeconfigurationui.ui:1456
@@ -1515,9 +1467,9 @@ msgstr "Fenêtres derrières ou maximisées"
 
 #. i18n: ectx: property (text), widget (QCheckBox, exceptionHideTitleBarCheckBox)
 #: config/ui/breezeexceptiondialog.ui:217
-#, fuzzy, kde-format
+#, kde-format
 msgid "Hide window titlebar:"
-msgstr "       Cacher la barre de titre :"
+msgstr "Cacher la barre de titre :"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: config/ui/breezeexceptiondialog.ui:247
@@ -1706,7 +1658,7 @@ msgstr "Couleur du texte titre avec fermer négative"
 #. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
 #: config/ui/buttoncolors.ui:194 config/ui/buttoncolors.ui:480
 #: config/ui/buttoncolors.ui:972 config/ui/buttoncolors.ui:1258
-#: config/ui/windowoutlinestyle.ui:1255 config/ui/windowoutlinestyle.ui:1345
+#: config/ui/windowoutlinestyle.ui:131 config/ui/windowoutlinestyle.ui:1394
 #, kde-format
 msgid "Accent colour"
 msgstr "Couleur d'accentuation"
@@ -1749,12 +1701,12 @@ msgstr "Couleur d'accentuation avec feux de trafic"
 #: config/ui/buttoncolors.ui:240 config/ui/buttoncolors.ui:533
 #: config/ui/buttoncolors.ui:1025 config/ui/buttoncolors.ui:1326
 #: config/ui/titlebaropacity.ui:79 config/ui/titlebaropacity.ui:136
-#: config/ui/windowoutlinestyle.ui:152 config/ui/windowoutlinestyle.ui:364
-#: config/ui/windowoutlinestyle.ui:526 config/ui/windowoutlinestyle.ui:686
-#: config/ui/windowoutlinestyle.ui:890 config/ui/windowoutlinestyle.ui:1136
-#: config/ui/windowoutlinestyle.ui:1452 config/ui/windowoutlinestyle.ui:1634
-#: config/ui/windowoutlinestyle.ui:1796 config/ui/windowoutlinestyle.ui:1956
-#: config/ui/windowoutlinestyle.ui:2121 config/ui/windowoutlinestyle.ui:2416
+#: config/ui/windowoutlinestyle.ui:240 config/ui/windowoutlinestyle.ui:452
+#: config/ui/windowoutlinestyle.ui:614 config/ui/windowoutlinestyle.ui:774
+#: config/ui/windowoutlinestyle.ui:978 config/ui/windowoutlinestyle.ui:1224
+#: config/ui/windowoutlinestyle.ui:1501 config/ui/windowoutlinestyle.ui:1683
+#: config/ui/windowoutlinestyle.ui:1845 config/ui/windowoutlinestyle.ui:2005
+#: config/ui/windowoutlinestyle.ui:2170 config/ui/windowoutlinestyle.ui:2465
 #, kde-format
 msgid "Transparent"
 msgstr "Transparent"
@@ -1780,12 +1732,12 @@ msgstr "Transparent"
 #: config/ui/buttoncolors.ui:285 config/ui/buttoncolors.ui:526
 #: config/ui/buttoncolors.ui:1018 config/ui/buttoncolors.ui:1333
 #: config/ui/titlebaropacity.ui:125 config/ui/titlebaropacity.ui:182
-#: config/ui/windowoutlinestyle.ui:198 config/ui/windowoutlinestyle.ui:410
-#: config/ui/windowoutlinestyle.ui:572 config/ui/windowoutlinestyle.ui:732
-#: config/ui/windowoutlinestyle.ui:936 config/ui/windowoutlinestyle.ui:1182
-#: config/ui/windowoutlinestyle.ui:1498 config/ui/windowoutlinestyle.ui:1680
-#: config/ui/windowoutlinestyle.ui:1842 config/ui/windowoutlinestyle.ui:2002
-#: config/ui/windowoutlinestyle.ui:2167 config/ui/windowoutlinestyle.ui:2462
+#: config/ui/windowoutlinestyle.ui:286 config/ui/windowoutlinestyle.ui:498
+#: config/ui/windowoutlinestyle.ui:660 config/ui/windowoutlinestyle.ui:820
+#: config/ui/windowoutlinestyle.ui:1024 config/ui/windowoutlinestyle.ui:1270
+#: config/ui/windowoutlinestyle.ui:1547 config/ui/windowoutlinestyle.ui:1729
+#: config/ui/windowoutlinestyle.ui:1891 config/ui/windowoutlinestyle.ui:2051
+#: config/ui/windowoutlinestyle.ui:2216 config/ui/windowoutlinestyle.ui:2511
 #, kde-format
 msgid "Opaque"
 msgstr "Opaque"
@@ -1925,6 +1877,7 @@ msgstr "Échelle d'arrière plan des bo&uton : "
 #. i18n: ectx: property (suffix), widget (QSpinBox, shadowStrengthInactive)
 #. i18n: ectx: property (suffix), widget (QSpinBox, titleBarOpacityActive_2)
 #. i18n: ectx: property (suffix), widget (QSpinBox, titleBarOpacityInactive_2)
+#. i18n: ectx: property (suffix), widget (QSpinBox, percentMaximizedTopBottomMargins)
 #. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineShadowColorOpacity)
 #. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineContrastOpacityActive)
 #. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineAccentColorOpacityActive)
@@ -1937,17 +1890,16 @@ msgstr "Échelle d'arrière plan des bo&uton : "
 #. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineAccentWithContrastOpacityInactive)
 #. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineCustomColorOpacityInactive)
 #. i18n: ectx: property (suffix), widget (QSpinBox, windowOutlineCustomWithContrastOpacityInactive)
-#. i18n: ectx: property (suffix), widget (QSpinBox, percentMaximizedTopBottomMargins)
 #: config/ui/buttonsizing.ui:89 config/ui/buttonsizing.ui:222
 #: config/ui/buttonsizing.ui:405 config/ui/shadowstyle.ui:93
 #: config/ui/shadowstyle.ui:198 config/ui/titlebaropacity.ui:99
 #: config/ui/titlebaropacity.ui:156 config/ui/titlebarspacing.ui:574
-#: config/ui/windowoutlinestyle.ui:172 config/ui/windowoutlinestyle.ui:384
-#: config/ui/windowoutlinestyle.ui:546 config/ui/windowoutlinestyle.ui:706
-#: config/ui/windowoutlinestyle.ui:910 config/ui/windowoutlinestyle.ui:1156
-#: config/ui/windowoutlinestyle.ui:1472 config/ui/windowoutlinestyle.ui:1654
-#: config/ui/windowoutlinestyle.ui:1816 config/ui/windowoutlinestyle.ui:1976
-#: config/ui/windowoutlinestyle.ui:2141 config/ui/windowoutlinestyle.ui:2436
+#: config/ui/windowoutlinestyle.ui:260 config/ui/windowoutlinestyle.ui:472
+#: config/ui/windowoutlinestyle.ui:634 config/ui/windowoutlinestyle.ui:794
+#: config/ui/windowoutlinestyle.ui:998 config/ui/windowoutlinestyle.ui:1244
+#: config/ui/windowoutlinestyle.ui:1521 config/ui/windowoutlinestyle.ui:1703
+#: config/ui/windowoutlinestyle.ui:1865 config/ui/windowoutlinestyle.ui:2025
+#: config/ui/windowoutlinestyle.ui:2190 config/ui/windowoutlinestyle.ui:2485
 #, no-c-format, kde-format
 msgid " %"
 msgstr " %"
@@ -2107,7 +2059,7 @@ msgstr "&Taille :"
 #. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
 #. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
 #: config/ui/shadowstyle.ui:52 config/ui/shadowstyle.ui:157
-#: config/ui/windowoutlinestyle.ui:1240 config/ui/windowoutlinestyle.ui:1330
+#: config/ui/windowoutlinestyle.ui:116 config/ui/windowoutlinestyle.ui:1379
 #, kde-format
 msgid "None"
 msgstr "Aucune"
@@ -2370,14 +2322,61 @@ msgstr "Marges supérieures/inférieures pour fenêtres maximisées :"
 msgid "Window Outline Thickness:"
 msgstr "Épaisseur du contour :"
 
+#. i18n: ectx: property (text), widget (QCheckBox, colorizeWindowOutlineWithButton)
+#: config/ui/windowoutlinestyle.ui:64
+#, kde-format
+msgid "Colourize with highlighted button's colour"
+msgstr "Coloriser avec la couleur du surlignage de bouton"
+
+#. i18n: ectx: property (text), widget (QLabel, label_21)
+#: config/ui/windowoutlinestyle.ui:76
+#, kde-format
+msgid "Thickness when colourized:"
+msgstr "Largeur lorsque colorié :"
+
 #. i18n: ectx: property (title), widget (QGroupBox, activeWindowGroupBox)
-#: config/ui/windowoutlinestyle.ui:60
+#: config/ui/windowoutlinestyle.ui:109
 #, kde-format
 msgid "Active Window"
 msgstr "Fenêtre active"
 
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:121 config/ui/windowoutlinestyle.ui:1384
+#, kde-format
+msgid "Shadow colour"
+msgstr "Couleur d'ombre"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:126 config/ui/windowoutlinestyle.ui:1389
+#, kde-format
+msgid "Contrast"
+msgstr "Contraste"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:136 config/ui/windowoutlinestyle.ui:1399
+#, kde-format
+msgid "Contrast blended with accent colour"
+msgstr "Contraste mêlé avec couleur d'accentuation"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:141 config/ui/windowoutlinestyle.ui:1404
+#, kde-format
+msgid "Custom colour"
+msgstr "Couleur personnalisée"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
+#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
+#: config/ui/windowoutlinestyle.ui:146 config/ui/windowoutlinestyle.ui:1409
+#, kde-format
+msgid "Contrast blended with custom colour"
+msgstr "Contraste mêlé avec couleur personnalisée"
+
 #. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineStyleActive)
-#: config/ui/windowoutlinestyle.ui:85
+#: config/ui/windowoutlinestyle.ui:160
 #, kde-format
 msgid ""
 "Lock to make Active and Inactive Thin Window Outlines have the same style"
@@ -2385,21 +2384,21 @@ msgstr "Verrouiller le style du contour pour fenêtre actives et inactives"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: config/ui/windowoutlinestyle.ui:98 config/ui/windowoutlinestyle.ui:1303
+#: config/ui/windowoutlinestyle.ui:186 config/ui/windowoutlinestyle.ui:1352
 #, kde-format
 msgid "Window Outline Style:"
 msgstr "Style de contour :"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, label_6)
-#: config/ui/windowoutlinestyle.ui:258 config/ui/windowoutlinestyle.ui:1410
+#: config/ui/windowoutlinestyle.ui:346 config/ui/windowoutlinestyle.ui:1459
 #, kde-format
 msgid "(relative to shadow opacity)"
 msgstr "(relatif à l'opacité de l'ombre)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, windowOutlineContrastFromColorSchemeActive)
 #. i18n: ectx: property (text), widget (QCheckBox, windowOutlineContrastFromColorSchemeInactive)
-#: config/ui/windowoutlinestyle.ui:300 config/ui/windowoutlinestyle.ui:1576
+#: config/ui/windowoutlinestyle.ui:388 config/ui/windowoutlinestyle.ui:1625
 #, fuzzy, kde-format
 msgid "Set contrast intensity from colour scheme "
 msgstr "Intensité du contraste du jeu de couleur "
@@ -2408,62 +2407,27 @@ msgstr "Intensité du contraste du jeu de couleur "
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #. i18n: ectx: property (text), widget (QLabel, label_18)
 #. i18n: ectx: property (text), widget (QLabel, label_20)
-#: config/ui/windowoutlinestyle.ui:815 config/ui/windowoutlinestyle.ui:1191
-#: config/ui/windowoutlinestyle.ui:2176 config/ui/windowoutlinestyle.ui:2404
+#: config/ui/windowoutlinestyle.ui:903 config/ui/windowoutlinestyle.ui:1279
+#: config/ui/windowoutlinestyle.ui:2225 config/ui/windowoutlinestyle.ui:2453
 #, kde-format
 msgid "Custom Colour:"
 msgstr "Couleur personnalisée :"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorActive)
 #. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorActive_2)
-#: config/ui/windowoutlinestyle.ui:963 config/ui/windowoutlinestyle.ui:1101
+#: config/ui/windowoutlinestyle.ui:1051 config/ui/windowoutlinestyle.ui:1189
 #, kde-format
 msgid "Lock to make Active and Inactive Custom Colours the same"
 msgstr "Verrouiller la couleur personnalisée active et inactive"
 
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
-#: config/ui/windowoutlinestyle.ui:1245 config/ui/windowoutlinestyle.ui:1335
-#, kde-format
-msgid "Shadow colour"
-msgstr "Couleur d'ombre"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
-#: config/ui/windowoutlinestyle.ui:1250 config/ui/windowoutlinestyle.ui:1340
-#, kde-format
-msgid "Contrast"
-msgstr "Contraste"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
-#: config/ui/windowoutlinestyle.ui:1260 config/ui/windowoutlinestyle.ui:1350
-#, kde-format
-msgid "Contrast blended with accent colour"
-msgstr "Contraste mêlé avec couleur d'accentuation"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
-#: config/ui/windowoutlinestyle.ui:1265 config/ui/windowoutlinestyle.ui:1355
-#, kde-format
-msgid "Custom colour"
-msgstr "Couleur personnalisée"
-
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleActive)
-#. i18n: ectx: property (text), item, widget (QComboBox, windowOutlineStyleInactive)
-#: config/ui/windowoutlinestyle.ui:1270 config/ui/windowoutlinestyle.ui:1360
-#, kde-format
-msgid "Contrast blended with custom colour"
-msgstr "Contraste mêlé avec couleur personnalisée"
-
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_7)
-#: config/ui/windowoutlinestyle.ui:1297
+#: config/ui/windowoutlinestyle.ui:1346
 #, kde-format
 msgid "Inactive Window"
 msgstr "Fenêtre inactive"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineStyleInactive)
-#: config/ui/windowoutlinestyle.ui:1374
+#: config/ui/windowoutlinestyle.ui:1423
 #, kde-format
 msgid ""
 "Lock to make Inactive and Active Thin Window Outlines have the same style"
@@ -2471,10 +2435,26 @@ msgstr "Verrouiller le style du contour pour fenêtre actives et inactives"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorInactive)
 #. i18n: ectx: property (toolTip), widget (QPushButton, lockWindowOutlineCustomColorInactive_2)
-#: config/ui/windowoutlinestyle.ui:2204 config/ui/windowoutlinestyle.ui:2358
+#: config/ui/windowoutlinestyle.ui:2253 config/ui/windowoutlinestyle.ui:2407
 #, kde-format
 msgid "Lock to make Inactive and Active Custom Colours the same"
 msgstr "Verrouiller la couleur personnalisée active et inactive"
+
+#, kde-format
+#~ msgid "  Material (dynamic minimize)"
+#~ msgstr "  Material (minimise dynamique)"
+
+#, kde-format
+#~ msgid "  Traditional (dynamic minimize)"
+#~ msgstr "  Traditionnel (minimise dynamique)"
+
+#, kde-format
+#~ msgid "  Traditional"
+#~ msgstr "  Traditionnel"
+
+#, kde-format
+#~ msgid "  Kisweet (dynamic minimize)"
+#~ msgstr "  Kisweet (minimise dynamique)"
 
 #, kde-format
 #~ msgid "Never"

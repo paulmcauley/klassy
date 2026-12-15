@@ -6,7 +6,7 @@
     <defs/>
     <g fill="none" fill-rule="evenodd" stroke="black" stroke-linecap="square" stroke-linejoin="bevel" stroke-width="1">
         <g class="ColorScheme-Text" fill="currentColor" fill-opacity="0.949996" font-family="Noto Sans" font-size="20" font-style="normal" font-weight="400" stroke="none" transform="matrix(1.33333,0,0,1.33333,0,0)">
-            <path d="M4.5,3.74925 L13.5,3.74925 L14.2507,3.74925 L14.2508,4.5 L14.2508,13.5 L14.2508,14.2507 L13.5,14.2508 L4.5,14.2508 L3.74925,14.2508 L3.74925,13.5 L3.74925,4.5 L3.74925,3.74925 L4.5,3.74925 Z M5.25075,4.5 L5.25075,13.5 L4.5,13.5 L4.5,12.7492 L13.5,12.7492 L13.5,13.5 L12.7492,13.5 L12.7492,4.5 L13.5,4.5 L13.5,5.25075 L4.5,5.25075 L4.5,4.5 L5.25075,4.5 Z " fill-rule="nonzero" vector-effect="none"/>
+            <path d="M3.75,3.74925 L14.25,3.74925 L15.0007,3.74925 L15.0008,4.5 L15.0008,13.5 L15.0008,14.2508 L14.25,14.2508 L3.75,14.2508 L2.99925,14.2508 L2.99925,13.5 L2.99925,4.5 L2.99925,3.74925 L3.75,3.74925 Z M4.50075,4.5 L4.50075,13.5 L3.75,13.5 L3.75,12.7492 L14.25,12.7492 L14.25,13.5 L13.4992,13.5 L13.4992,4.5 L14.25,4.5 L14.25,5.25075 L3.75,5.25075 L3.75,4.5 L4.50075,4.5 Z " fill-rule="nonzero" vector-effect="none"/>
         </g>
     </g>
 </svg>

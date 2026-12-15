@@ -1,5 +1,5 @@
 [Klassy Window Decoration Preset File]
-version=6.7.4.git
+version=6.7.4
 
 [Windeco Preset KLCXP]
 AdjustBackgroundColorOnPoorContrastActive=false
@@ -21,7 +21,7 @@ ButtonIconColorsActive=TitleBarText
 ButtonIconColorsInactive=TitleBarText
 ButtonIconOpacityActive=100
 ButtonIconOpacityInactive=100
-ButtonIconStyle=Traditional
+ButtonIconStyle=CairnDynamic
 ButtonOverrideColorsActiveApplicationMenu=
 ButtonOverrideColorsActiveClose=
 ButtonOverrideColorsActiveContextHelp=
@@ -81,6 +81,8 @@ LockTitleBarLeftRightMargins=true
 LockTitleBarTopBottomMargins=true
 LockWindowOutlineCustomColorActiveInactive=true
 LockWindowOutlineStyleActiveInactive=true
+LongPressCloseMinimizeToTray=false
+LongPressMinimizeAllOthers=true
 MatchTitleBarToApplicationColor=false
 NegativeCloseBackgroundHoverPressActive=false
 NegativeCloseBackgroundHoverPressInactive=false
@@ -146,6 +148,7 @@ TitleBarLeftMargin=4
 TitleBarOpacityActive=100
 TitleBarOpacityInactive=100
 TitleBarRightMargin=4
+TitleBarSeparatorThickness=2
 TitleBarTopMargin=2
 TitleSidePadding=8
 UnderlineTitle=false
@@ -184,3 +187,4 @@ WindowOutlineShadowColorOpacity=20
 WindowOutlineStyleActive=None
 WindowOutlineStyleInactive=None
 WindowOutlineThickness=1.49
+WindowOutlineThicknessColorized=2

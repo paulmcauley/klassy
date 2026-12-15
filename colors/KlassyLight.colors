@@ -115,7 +115,7 @@ shadeSortColumn=true
 contrast=4
 
 [WM]
-activeBackground=42,46,50,191
+activeBackground=42,46,50,204
 activeBlend=227,229,231
 activeForeground=252,252,252
 inactiveBackground=239,240,241

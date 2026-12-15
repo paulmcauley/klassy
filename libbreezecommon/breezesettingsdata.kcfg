@@ -8,6 +8,9 @@
   <group name="Global">
     <!-- used to indicate that Klassy settings have been set for the specified look-and-feel global theme -->
     <entry name="LookAndFeelSet" type="String" />
+    <entry name="MigratedPre674" type = "Bool">
+        <default>false</default>
+    </entry>
   </group>
 
   <group name="Windeco">
@@ -18,21 +21,13 @@
     <entry name="ButtonIconStyle" type="Enum">
       <choices>
           <choice name="SystemIconTheme" />
-          <choice name="MaterialDynamic" />
-          <choice name="MaterialCentered" />
-          <choice name="Material" />
+          <choice name="CairnDynamic" />
+          <choice name="CairnCentered" />
+          <choice name="Cairn" />
           <choice name="Oxygen" />
-          <choice name="KiteDynamic" />
-          <choice name="Kite" />
-          <choice name="TraditionalDynamic" />
-          <choice name="Traditional" />
-          <choice name="Metro" />
-          <choice name="Fluent" />
           <choice name="Ark" />
-          <choice name="KisweetDynamic" />
-          <choice name="Kisweet" />
       </choices>
-      <default>MaterialDynamic</default>
+      <default>CairnDynamic</default>
     </entry>
 
     <!-- button size -->
@@ -114,6 +109,12 @@
         <default>true</default>
     </entry>
 
+    <entry name="TitleBarSeparatorThickness" type = "Double">
+        <default>2.0</default>
+        <min>0.5</min>
+        <max>10</max>
+    </entry>
+
     <entry name="BoldTitle" type = "Bool">
         <default>true</default>
     </entry>
@@ -140,10 +141,6 @@
     
     <entry name="DrawBorderOnMaximizedWindows" type = "Bool">
         <default>false</default>
-    </entry>
-
-    <entry name="ColorizeWindowOutlineWithButton" type = "Bool">
-        <default>true</default>
     </entry>
 
     <!-- ______________________________ANIMATIONS______________________________ -->
@@ -423,7 +420,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>72</default>
+        <default>85</default>
         <min>0</min>
         <max>100</max>
     </entry>
@@ -836,7 +833,7 @@
         <default>true</default>
     </entry>
 
-    <entry name="longPressCloseMinimizeToTray" type = "Bool">
+    <entry name="LongPressCloseMinimizeToTray" type = "Bool">
         <default>false</default>
     </entry>
 
@@ -852,13 +849,13 @@
 
   <group name="TitleBarSpacing">
     <entry name="TitleBarTopMargin" type = "Double">
-       <default>3.6</default>
+       <default>4</default>
        <min>0</min>
        <max>50</max>
     </entry>
 
     <entry name="TitleBarBottomMargin" type = "Double">
-       <default>3.6</default>
+       <default>4</default>
        <min>0</min>
        <max>50</max>
     </entry>
@@ -955,6 +952,16 @@
 
     <entry name="WindowOutlineThickness" type = "Double">
         <default>1.0</default>
+        <min>0.5</min>
+        <max>10</max>
+    </entry>
+
+    <entry name="ColorizeWindowOutlineWithButton" type = "Bool">
+        <default>true</default>
+    </entry>
+
+    <entry name="WindowOutlineThicknessColorized" type = "Double">
+        <default>2.0</default>
         <min>0.5</min>
         <max>10</max>
     </entry>
