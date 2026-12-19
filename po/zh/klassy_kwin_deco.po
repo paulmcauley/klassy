@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 20:54+0000\n"
-"PO-Revision-Date: 2026-12-15 22:20+0800\n"
+"PO-Revision-Date: 2026-12-19 23:59+0800\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: zh_CN\n"
@@ -932,25 +932,25 @@ msgstr "48 - 最大"
 #: config/ui/breezeconfigurationui.ui:357
 #, kde-format
 msgid "Full-height Rectangle"
-msgstr "大直角矩形"
+msgstr "全直角矩形"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
 #: config/ui/breezeconfigurationui.ui:362
 #, kde-format
 msgid "Full-height Rounded Rectangle"
-msgstr "大圆角矩形"
+msgstr "全圆角矩形"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
 #: config/ui/breezeconfigurationui.ui:367
 #, kde-format
 msgid "Integrated Rounded Rectangle"
-msgstr "结合的圆角矩形"
+msgstr "整合圆角矩形"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
 #: config/ui/breezeconfigurationui.ui:372
 #, kde-format
 msgid "Integrated Rounded Rectangle, grouped"
-msgstr "结合的圆角分组矩形"
+msgstr "整合的圆角分组矩形"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, buttonShape)
 #: config/ui/breezeconfigurationui.ui:377
@@ -2176,7 +2176,7 @@ msgid ""
 "Apply these opacity settings to entire Header area\n"
 "(experimental, Klassy application style required)"
 msgstr ""
-"将这些不透明度设置应用于整个头部区域\n"
+"将这些不透明度设置应用于整个顶部区域\n"
 "（实验性功能，需要 Klassy 应用样式）"
 
 #. i18n: ectx: property (text), widget (QCheckBox, blurTransparentTitleBars)
@@ -2302,7 +2302,7 @@ msgstr "窗口轮廓粗细："
 #: config/ui/windowoutlinestyle.ui:64
 #, kde-format
 msgid "Colourize with highlighted button's colour"
-msgstr "使用按钮高亮颜色着色"
+msgstr "点击按钮时用高亮颜色着色"
 
 #. i18n: ectx: property (text), widget (QLabel, label_21)
 #: config/ui/windowoutlinestyle.ui:76
