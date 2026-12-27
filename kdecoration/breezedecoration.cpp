@@ -798,8 +798,11 @@ void Decoration::setGlobalLookAndFeelOptions(QString lookAndFeelPackageName)
     // only allow one thread at a time to set the look-and-feel options
     std::unique_lock<std::mutex> lock(g_setGlobalLookAndFeelOptionsMutex, std::try_to_lock);
     if (lock.owns_lock()) {
-        m_internalSettings->setLookAndFeelSet(lookAndFeelPackageName);
-        m_internalSettings->save();
+        // m_internalSettings can contain window-specific override values, which must not be saved to the global config
+        InternalSettings globalSettings;
+        globalSettings.load();
+        globalSettings.setLookAndFeelSet(lookAndFeelPackageName);
+        globalSettings.save();
 
         QString presetToLoad;
         QStringList klassyLookAndFeels = {QStringLiteral("org.kde.klassydarkleftpanel.desktop"),
